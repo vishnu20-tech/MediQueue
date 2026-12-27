@@ -15,7 +15,7 @@ export function SocketProvider({ children }) {
             return;
         }
         const newSocket = io(
-    import.meta.env.VITE_API_URL || 'http://localhost:3000',
+    import.meta.env.MEDIQUEUE_API_URL || 'http://localhost:3000',
     {
         withCredentials: true,
         transports: ['websocket', 'polling']

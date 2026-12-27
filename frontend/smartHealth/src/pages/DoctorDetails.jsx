@@ -22,7 +22,7 @@ function DoctorDetails() {
                 setError('');
 
                 const response = await axios.get(
-                    `${import.meta.env.VITE_API_URL || 'http://localhost:3000'}/doctors/${id}`,
+                    `${import.meta.env.MEDIQUEUE_API_URL || 'http://localhost:3000'}/doctors/${id}`,
                     { signal: controller.signal }
                 );
 

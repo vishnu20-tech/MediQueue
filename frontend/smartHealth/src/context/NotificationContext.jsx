@@ -13,7 +13,7 @@ import { useSocket } from './SocketContext';
 const NotificationContext = createContext(null);
 
 const API = axios.create({
-    baseURL: 'http://localhost:3000',
+    baseURL: import.meta.env.MEDIQUEUE_API_URL || 'http://localhost:3000',
     withCredentials: true
 });
 
