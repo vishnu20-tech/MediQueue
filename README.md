@@ -2,6 +2,10 @@
 
 MediQueue is a full-stack healthcare appointment and queue management application built using the MERN stack. It helps patients book doctor appointments, manage schedules, and track their queue status while providing doctors and administrators with dedicated dashboards to manage healthcare operations.
 
+**Live Demo:** [MediQueue](https://mediqueue-nine-murex.vercel.app/)
+
+**GitHub Repository:** [MediQueue](https://github.com/vishnu20-tech/MediQueue)
+
 ## Features
 
 ### Patient
@@ -75,19 +79,19 @@ MediQueue/
 │       ├── package.json
 │       └── vite.config.js
 │
+├── screenshots/
 └── README.md
 ```
 
 ## Getting Started
 
 ### Prerequisites
-
 - Node.js
 - npm
 - MongoDB
 - Git
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/vishnu20-tech/MediQueue.git
@@ -101,7 +105,7 @@ cd backend
 npm install
 ```
 
-Create a `.env` file inside the backend folder and configure the required environment variables:
+Create a `.env` file inside the backend folder:
 
 ```env
 PORT=3000
@@ -152,7 +156,7 @@ The application will be available at:
 
 ## Testing
 
-The backend test suite uses Jest and Supertest.
+The backend test suite uses Jest and Supertest to test API endpoints.
 
 Run the tests from the backend directory:
 
@@ -162,7 +166,37 @@ npm test
 
 ## Screenshots
 
-Screenshots of the application will be added here.
+### 1. Home Page
+
+![Home Page](./screenshots/home.png)
+
+### 2. Doctors Listing
+
+![Doctors Listing](./screenshots/doctors.png)
+
+### 3. Appointment Booking
+
+![Appointment Booking](./screenshots/booking.png)
+
+### 4. Patient Dashboard
+
+![Patient Dashboard](./screenshots/patient-dashboard.png)
+
+### 5. Doctor Dashboard
+
+![Doctor Dashboard](./screenshots/doctor-dashboard.png)
+
+### 6. Admin Dashboard
+
+![Admin Dashboard](./screenshots/admin-dashboard.png)
+
+### 7. Queue Management
+
+![Queue Management](./screenshots/queue-management.png)
+
+### 8. API Testing
+
+![Postman API Testing](./screenshots/postman-api.png)
 
 ## Future Improvements
 
